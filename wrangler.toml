@@ -1,0 +1,8 @@
+name = "vibe-art"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+# Para persistir edições do painel da Christine em produção no Cloudflare Pages:
+# 1. Crie um KV Namespace no painel do Cloudflare (Workers & Pages > KV) chamado VIBE_ART_KV
+# 2. Vincule o KV ao projeto Pages com o Binding Name: VIBE_ART_KV
+# 3. Adicione os Secrets: ADMIN_PASSWORD e SESSION_SECRET em Settings > Environment Variables

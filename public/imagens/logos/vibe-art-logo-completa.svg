@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" fill="none">
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="420" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8FF" />
+      <stop offset="55%" stop-color="#EFE6FF" />
+      <stop offset="100%" stop-color="#E4D4FF" />
+    </linearGradient>
+    <linearGradient id="cdGradFull" x1="20" y1="16" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="55%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#4C1D95" />
+    </linearGradient>
+    <linearGradient id="brushGradFull" x1="36" y1="30" x2="90" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5D0FE" />
+      <stop offset="100%" stop-color="#C4B5FD" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="120" rx="28" fill="url(#bgCard)" />
+  <g transform="translate(24, 22) scale(1.2)">
+    <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#cdGradFull)" />
+    <circle cx="32" cy="32" r="24" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.2" />
+    <path d="M16 45C20 25 35 16 50 18C44 26 35 31 23 32.5" stroke="url(#brushGradFull)" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.92" />
+    <path d="M31 22.5C28.3 20.3 24.3 20.4 21.6 23C18.7 26 18.7 31.3 21.6 34.4C24.3 37.2 28.4 37.3 31.1 35" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M33.2 21V42.5M33.2 21H38.4C43.9 21 47.4 25.3 47.4 31.7C47.4 38.2 43.9 42.5 38.4 42.5H33.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="46.5" cy="18.2" r="2.1" fill="#FDE68A" />
+  </g>
+  <text x="122" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="600" fill="#251742">Vibe Art</text>
+  <text x="124" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#7C3AED">BY CHRISTINE DIOGO</text>
+</svg>

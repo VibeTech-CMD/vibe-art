@@ -1,0 +1,20 @@
+# Organização das Fotos — Vibe Art (Christine Diogo)
+
+Todas as imagens do site ficam organizadas dentro de `public/imagens/`:
+
+- `public/imagens/logos/`
+  - `vibe-art-cd-logo.svg` (arte oficial da logo CD / Vibe Art)
+  - `vibe-art-logo-completa.svg` (arte horizontal com monograma + nome Vibe Art by Christine Diogo)
+
+- `public/imagens/quadros/<nome-do-quadro>/`
+  Para cada quadro, crie ou abra a pasta com o nome da obra (sem acentos, separado por hífen) e salve as fotos conforme a posição:
+  - `frontal.jpg`  -> foto principal de frente
+  - `lateral.jpg`  -> foto em ângulo lateral (mostrando a borda/profundidade da tela)
+  - `superior.jpg` -> foto de cima ou detalhe aproximado das pinceladas
+  - `traseira.jpg` -> foto do verso da tela (acabamento/assinatura)
+
+Exemplo:
+  public/imagens/quadros/crepusculo-em-lavanda/frontal.jpg
+  public/imagens/quadros/crepusculo-em-lavanda/lateral.jpg
+  public/imagens/quadros/crepusculo-em-lavanda/superior.jpg
+  public/imagens/quadros/crepusculo-em-lavanda/traseira.jpg
