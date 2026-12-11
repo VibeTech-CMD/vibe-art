@@ -17,9 +17,10 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     return jsonResponse({ error: 'Content-Type deve ser application/json.' }, 415);
   }
 
+  // TODO(pre-launch): elevar novamente para >= 12 caracteres ao oficializar o site
   if (
     !env.ADMIN_PASSWORD ||
-    env.ADMIN_PASSWORD.length < 12 ||
+    env.ADMIN_PASSWORD.length < 6 ||
     !env.SESSION_SECRET ||
     env.SESSION_SECRET.length < 32
   ) {
